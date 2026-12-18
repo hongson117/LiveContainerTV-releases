@@ -12,7 +12,7 @@
 
 ## Recommended Installation
 
-Install wirelessly from iPhone/iPad onto Apple TV using **[4AppleTV](https://github.com/hongson117/4AppleTV)** (**Sideload ▸ GitHub Library ▸ LiveContainerTV**), which automatically bootstraps the signing identity for LiveContainerTV during installation.
+Install wirelessly from iPhone/iPad onto Apple TV using **[4AppleTV-S (100% Free)](https://github.com/hongson117/4AppleTV-S)** or **[4AppleTV](https://github.com/hongson117/4AppleTV)** (**LiveContainer / Sideload ▸ Library ▸ LiveContainerTV**), which automatically bootstraps the signing identity for LiveContainerTV during installation.
 
 ## Contact & Support
 
